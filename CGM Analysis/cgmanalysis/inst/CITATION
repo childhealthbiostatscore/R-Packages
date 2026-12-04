@@ -17,7 +17,7 @@ bibentry(
   volume = "14",
   number = "10",
   pages = "e0216851",
-  url = "https://pubmed.ncbi.nlm.nih.gov/31603912/",
+  url = "https://doi.org/10.1371/journal.pone.0216851",
   textVersion =
     paste(
       "Vigers, T., Chan, C. L., Snell-Bergeon, J., Bjornstad, P., Zeitler, P. S., Forlenza, G., & Pyle, L. (2019).",
